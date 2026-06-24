@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MatchMind 2026 — AI World Cup Intelligence</title>
+  <meta name="description" content="AI-powered World Cup 2026 fan intelligence hub. Get match predictions, team analysis, and chat with our IBM Granite-powered soccer expert." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Animated Background ── -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- ── Header ── -->
+  <header class="header" role="banner">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon" aria-hidden="true">⚽</span>
+        <div class="logo-text">
+          <span class="logo-name">MatchMind</span>
+          <span class="logo-year">2026</span>
+        </div>
+        <div class="ibm-badge" title="Powered by IBM Granite via watsonx.ai">
+          <span class="ibm-dot"></span>IBM Granite AI
+        </div>
+      </div>
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <button class="nav-btn active" id="nav-chat" data-tab="chat" aria-selected="true">
+          <span class="nav-icon">💬</span> AI Chat
+        </button>
+        <button class="nav-btn" id="nav-predict" data-tab="predict" aria-selected="false">
+          <span class="nav-icon">🔮</span> Predict
+        </button>
+        <button class="nav-btn" id="nav-groups" data-tab="groups" aria-selected="false">
+          <span class="nav-icon">🏆</span> Groups
+        </button>
+      </nav>
+      <div class="status-indicator" id="status-indicator" aria-live="polite">
+        <span class="status-dot"></span>
+        <span class="status-text">Connecting…</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Main Content ── -->
+  <main class="main" role="main">
+
+    <!-- ── Hero Banner ── -->
+    <section class="hero" aria-label="Hero banner">
+      <div class="hero-content">
+        <div class="hero-badge">🌍 FIFA World Cup 2026 · USA · Canada · Mexico</div>
+        <h1 class="hero-title">Your AI Soccer<br /><span class="hero-highlight">Expert is Here</span></h1>
+        <p class="hero-subtitle">Ask anything. Predict any match. Explore all 48 teams. Powered by IBM Granite.</p>
+        <div class="hero-stats" role="list" aria-label="Tournament statistics">
+          <div class="hero-stat" role="listitem"><strong>48</strong><span>Teams</span></div>
+          <div class="hero-stat" role="listitem"><strong>12</strong><span>Groups</span></div>
+          <div class="hero-stat" role="listitem"><strong>104</strong><span>Matches</span></div>
+          <div class="hero-stat" role="listitem"><strong>3</strong><span>Nations</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Tab Panels ── -->
+    <div class="tabs-container">
+
+      <!-- Chat Panel -->
+      <section id="panel-chat" class="tab-panel active" role="tabpanel" aria-labelledby="nav-chat">
+        <div class="chat-layout">
+          <div class="chat-sidebar">
+            <h2 class="sidebar-title">Quick Questions</h2>
+            <div class="quick-questions" role="list">
+              <button class="quick-q" data-q="Who are the favorites to win the 2026 World Cup?" role="listitem">
+                🏆 Who are the favorites to win?
+              </button>
+              <button class="quick-q" data-q="Tell me about Group D — Brazil vs Uruguay" role="listitem">
+                🇧🇷 Tell me about Group D
+              </button>
+              <button class="quick-q" data-q="What makes France such a strong team in 2026?" role="listitem">
+                🇫🇷 Why is France so dangerous?
+              </button>
+              <button class="quick-q" data-q="How will the USA perform in front of their home crowd?" role="listitem">
+                🇺🇸 Can the USA make a run?
+              </button>
+              <button class="quick-q" data-q="Who should I watch for surprise upsets in the group stage?" role="listitem">
+                😱 Biggest potential upsets?
+              </button>
+              <button class="quick-q" data-q="Tell me about Lamine Yamal and Spain's young squad" role="listitem">
+                ⭐ Spain's young talent?
+              </button>
+              <button class="quick-q" data-q="Is this Messi's last World Cup? How will Argentina defend their title?" role="listitem">
+                🐐 Messi's last World Cup?
+              </button>
+              <button class="quick-q" data-q="Which African teams have the best chance of making the knockout rounds?" role="listitem">
+                🌍 Best African teams?
+              </button>
+            </div>
+          </div>
+
+          <div class="chat-main">
+            <div class="chat-messages" id="chat-messages" role="log" aria-label="Chat messages" aria-live="polite">
+              <div class="chat-message assistant" id="welcome-msg">
+                <div class="msg-avatar" aria-hidden="true">⚽</div>
+                <div class="msg-bubble">
+                  <p>Hey there! I'm <strong>MatchMind</strong>, your IBM Granite-powered World Cup 2026 expert. 🏆</p>
+                  <p>Ask me anything — match predictions, team analysis, player spotlights, group stage dynamics, or which underdog is about to shock the world. I've got the intel on all <strong>48 teams</strong> heading to the USA, Canada, and Mexico.</p>
+                  <p>What's on your mind?</p>
+                </div>
+              </div>
+            </div>
+            <div class="chat-input-area">
+              <div class="chat-input-wrapper">
+                <input
+                  type="text"
+                  id="chat-input"
+                  class="chat-input"
+                  placeholder="Ask about any team, player, or matchup…"
+                  aria-label="Chat message input"
+                  autocomplete="off"
+                  maxlength="500"
+                />
+                <button id="chat-send-btn" class="chat-send-btn" aria-label="Send message">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                </button>
+              </div>
+              <div class="chat-hint">Powered by <strong>IBM Granite</strong> — ibm/granite-3-3-8b-instruct</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Predict Panel -->
+      <section id="panel-predict" class="tab-panel" role="tabpanel" aria-labelledby="nav-predict">
+        <div class="predict-layout">
+          <div class="predict-header">
+            <h2 class="section-title">🔮 AI Match Predictor</h2>
+            <p class="section-subtitle">Select any two World Cup 2026 teams and let IBM Granite analyze the matchup</p>
+          </div>
+
+          <div class="predict-form-card">
+            <div class="team-selectors">
+              <div class="team-selector-group">
+                <label class="selector-label" for="team-a-select">🏠 Home / Team A</label>
+                <div class="select-wrapper">
+                  <select id="team-a-select" class="team-select" aria-label="Select home team">
+                    <option value="">Select a team…</option>
+                  </select>
+                </div>
+                <div class="selected-team-card" id="team-a-card" aria-live="polite"></div>
+              </div>
+
+              <div class="vs-divider" aria-hidden="true">
+                <div class="vs-line"></div>
+                <span class="vs-text">VS</span>
+                <div class="vs-line"></div>
+              </div>
+
+              <div class="team-selector-group">
+                <label class="selector-label" for="team-b-select">✈️ Away / Team B</label>
+                <div class="select-wrapper">
+                  <select id="team-b-select" class="team-select" aria-label="Select away team">
+                    <option value="">Select a team…</option>
+                  </select>
+                </div>
+                <div class="selected-team-card" id="team-b-card" aria-live="polite"></div>
+              </div>
+            </div>
+
+            <button id="predict-btn" class="predict-btn" aria-label="Generate AI match prediction">
+              <span class="predict-btn-icon">🔮</span>
+              <span class="predict-btn-text">Generate AI Prediction</span>
+            </button>
+          </div>
+
+          <div id="prediction-result" class="prediction-result" aria-live="polite" style="display:none;"></div>
+        </div>
+      </section>
+
+      <!-- Groups Panel -->
+      <section id="panel-groups" class="tab-panel" role="tabpanel" aria-labelledby="nav-groups">
+        <div class="groups-layout">
+          <div class="groups-header">
+            <h2 class="section-title">🏆 Group Stage Explorer</h2>
+            <p class="section-subtitle">All 12 groups · 48 teams · World Cup 2026</p>
+          </div>
+          <div class="groups-grid" id="groups-grid" aria-label="World Cup 2026 groups">
+            <div class="loading-groups">
+              <div class="spinner" aria-label="Loading groups"></div>
+              <span>Loading groups…</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ── Footer ── -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span>⚽ MatchMind 2026</span>
+        <span class="footer-sep">·</span>
+        <span>Built with IBM Granite AI</span>
+      </div>
+      <div class="footer-right">
+        <a href="https://ibm.com/watsonx" target="_blank" rel="noopener noreferrer" class="footer-link">IBM watsonx.ai</a>
+        <span class="footer-sep">·</span>
+        <span>FIFA World Cup 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

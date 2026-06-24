@@ -1,0 +1,88 @@
+{
+  "groups": [
+    {
+      "id": "A",
+      "name": "Group A",
+      "host_city": "Mexico City / Los Angeles",
+      "teams": ["Germany", "Italy", "Canada", "Ghana"],
+      "summary": "A tough UEFA clash between Germany and Italy, with Canada seeking to impress as hosts."
+    },
+    {
+      "id": "B",
+      "name": "Group B",
+      "host_city": "New York / Dallas",
+      "teams": ["England", "Mexico", "Croatia", "Iran"],
+      "summary": "England and Mexico are heavy favorites in a group with tournament experience from Croatia and Iran."
+    },
+    {
+      "id": "C",
+      "name": "Group C",
+      "host_city": "Los Angeles / Seattle",
+      "teams": ["Netherlands", "Belgium", "Tunisia", "New Zealand"],
+      "summary": "Two European heavyweights clash in what could be a group-stage highlight."
+    },
+    {
+      "id": "D",
+      "name": "Group D",
+      "host_city": "Boston / Toronto",
+      "teams": ["Brazil", "Uruguay", "Turkey", "Algeria"],
+      "summary": "A South American derby headlined by Brazil and Uruguay, with exciting young Turkey lurking."
+    },
+    {
+      "id": "E",
+      "name": "Group E",
+      "host_city": "Miami / Atlanta",
+      "teams": ["France", "Japan", "Poland", "Panama"],
+      "summary": "France are heavy favorites but Japan's giant-killing ability makes this group fascinating."
+    },
+    {
+      "id": "F",
+      "name": "Group F",
+      "host_city": "San Francisco / Houston",
+      "teams": ["Portugal", "Switzerland", "Ukraine", "Saudi Arabia"],
+      "summary": "Portugal's probable last World Cup with Ronaldo — can they finally lift the trophy?"
+    },
+    {
+      "id": "G",
+      "name": "Group G",
+      "host_city": "Philadelphia / Kansas City",
+      "teams": ["Argentina", "Senegal", "Denmark", "Hungary"],
+      "summary": "The defending champions in a group they should navigate, with Senegal as dangerous outsiders."
+    },
+    {
+      "id": "H",
+      "name": "Group H",
+      "host_city": "Dallas / Los Angeles",
+      "teams": ["Spain", "South Korea", "Serbia", "Jamaica"],
+      "summary": "Spain favorites with Son Heung-min's Korea ready to cause an upset."
+    },
+    {
+      "id": "I",
+      "name": "Group I",
+      "host_city": "New York / Boston",
+      "teams": ["Morocco", "Australia", "Romania", "Costa Rica"],
+      "summary": "Morocco, the 2022 semi-finalists, are heavy favorites in this group."
+    },
+    {
+      "id": "J",
+      "name": "Group J",
+      "host_city": "Seattle / Vancouver",
+      "teams": ["Colombia", "Bolivia", "Scotland", "Egypt"],
+      "summary": "Colombia are in form and expected to top this group, but Egypt's Salah is a wildcard."
+    },
+    {
+      "id": "K",
+      "name": "Group K",
+      "host_city": "Chicago / Toronto",
+      "teams": ["USA", "Ecuador", "Austria", "Cameroon"],
+      "summary": "The USA's home tournament — they must get out of this group to satisfy massive expectations."
+    },
+    {
+      "id": "L",
+      "name": "Group L",
+      "host_city": "Guadalajara / Miami",
+      "teams": ["Chile", "Venezuela", "Slovakia", "Qatar"],
+      "summary": "The most open group — any two teams could qualify."
+    }
+  ]
+}

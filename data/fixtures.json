@@ -1,0 +1,87 @@
+{
+  "fixtures": [
+    { "id": 1, "group": "A", "home": "Germany", "away": "Italy", "date": "2026-06-12", "venue": "SoFi Stadium, Los Angeles" },
+    { "id": 2, "group": "A", "home": "Canada", "away": "Ghana", "date": "2026-06-12", "venue": "Estadio Azteca, Mexico City" },
+    { "id": 3, "group": "A", "home": "Germany", "away": "Ghana", "date": "2026-06-17", "venue": "Rose Bowl, Los Angeles" },
+    { "id": 4, "group": "A", "home": "Canada", "away": "Italy", "date": "2026-06-17", "venue": "BC Place, Vancouver" },
+    { "id": 5, "group": "A", "home": "Germany", "away": "Canada", "date": "2026-06-22", "venue": "Rose Bowl, Los Angeles" },
+    { "id": 6, "group": "A", "home": "Italy", "away": "Ghana", "date": "2026-06-22", "venue": "AT&T Stadium, Dallas" },
+
+    { "id": 7, "group": "B", "home": "England", "away": "Mexico", "date": "2026-06-13", "venue": "MetLife Stadium, New York" },
+    { "id": 8, "group": "B", "home": "Croatia", "away": "Iran", "date": "2026-06-13", "venue": "AT&T Stadium, Dallas" },
+    { "id": 9, "group": "B", "home": "England", "away": "Iran", "date": "2026-06-18", "venue": "MetLife Stadium, New York" },
+    { "id": 10, "group": "B", "home": "Mexico", "away": "Croatia", "date": "2026-06-18", "venue": "Estadio Akron, Guadalajara" },
+    { "id": 11, "group": "B", "home": "England", "away": "Croatia", "date": "2026-06-23", "venue": "MetLife Stadium, New York" },
+    { "id": 12, "group": "B", "home": "Mexico", "away": "Iran", "date": "2026-06-23", "venue": "Estadio Azteca, Mexico City" },
+
+    { "id": 13, "group": "C", "home": "Netherlands", "away": "Belgium", "date": "2026-06-13", "venue": "Levi's Stadium, San Francisco" },
+    { "id": 14, "group": "C", "home": "Tunisia", "away": "New Zealand", "date": "2026-06-13", "venue": "CenturyLink Field, Seattle" },
+    { "id": 15, "group": "C", "home": "Netherlands", "away": "New Zealand", "date": "2026-06-18", "venue": "Levi's Stadium, San Francisco" },
+    { "id": 16, "group": "C", "home": "Belgium", "away": "Tunisia", "date": "2026-06-18", "venue": "Allegiant Stadium, Las Vegas" },
+    { "id": 17, "group": "C", "home": "Netherlands", "away": "Tunisia", "date": "2026-06-23", "venue": "Levi's Stadium, San Francisco" },
+    { "id": 18, "group": "C", "home": "Belgium", "away": "New Zealand", "date": "2026-06-23", "venue": "Allegiant Stadium, Las Vegas" },
+
+    { "id": 19, "group": "D", "home": "Brazil", "away": "Uruguay", "date": "2026-06-14", "venue": "Hard Rock Stadium, Miami" },
+    { "id": 20, "group": "D", "home": "Turkey", "away": "Algeria", "date": "2026-06-14", "venue": "Lincoln Financial Field, Philadelphia" },
+    { "id": 21, "group": "D", "home": "Brazil", "away": "Algeria", "date": "2026-06-19", "venue": "Hard Rock Stadium, Miami" },
+    { "id": 22, "group": "D", "home": "Uruguay", "away": "Turkey", "date": "2026-06-19", "venue": "Scotiabank Arena, Toronto" },
+    { "id": 23, "group": "D", "home": "Brazil", "away": "Turkey", "date": "2026-06-24", "venue": "Hard Rock Stadium, Miami" },
+    { "id": 24, "group": "D", "home": "Uruguay", "away": "Algeria", "date": "2026-06-24", "venue": "Lincoln Financial Field, Philadelphia" },
+
+    { "id": 25, "group": "E", "home": "France", "away": "Japan", "date": "2026-06-14", "venue": "Mercedes-Benz Stadium, Atlanta" },
+    { "id": 26, "group": "E", "home": "Poland", "away": "Panama", "date": "2026-06-14", "venue": "Arrowhead Stadium, Kansas City" },
+    { "id": 27, "group": "E", "home": "France", "away": "Panama", "date": "2026-06-19", "venue": "Mercedes-Benz Stadium, Atlanta" },
+    { "id": 28, "group": "E", "home": "Japan", "away": "Poland", "date": "2026-06-19", "venue": "NRG Stadium, Houston" },
+    { "id": 29, "group": "E", "home": "France", "away": "Poland", "date": "2026-06-24", "venue": "Mercedes-Benz Stadium, Atlanta" },
+    { "id": 30, "group": "E", "home": "Japan", "away": "Panama", "date": "2026-06-24", "venue": "NRG Stadium, Houston" },
+
+    { "id": 31, "group": "F", "home": "Portugal", "away": "Switzerland", "date": "2026-06-15", "venue": "Levi's Stadium, San Francisco" },
+    { "id": 32, "group": "F", "home": "Ukraine", "away": "Saudi Arabia", "date": "2026-06-15", "venue": "NRG Stadium, Houston" },
+    { "id": 33, "group": "F", "home": "Portugal", "away": "Saudi Arabia", "date": "2026-06-20", "venue": "Levi's Stadium, San Francisco" },
+    { "id": 34, "group": "F", "home": "Switzerland", "away": "Ukraine", "date": "2026-06-20", "venue": "SoFi Stadium, Los Angeles" },
+    { "id": 35, "group": "F", "home": "Portugal", "away": "Ukraine", "date": "2026-06-25", "venue": "Levi's Stadium, San Francisco" },
+    { "id": 36, "group": "F", "home": "Switzerland", "away": "Saudi Arabia", "date": "2026-06-25", "venue": "SoFi Stadium, Los Angeles" },
+
+    { "id": 37, "group": "G", "home": "Argentina", "away": "Senegal", "date": "2026-06-15", "venue": "MetLife Stadium, New York" },
+    { "id": 38, "group": "G", "home": "Denmark", "away": "Hungary", "date": "2026-06-15", "venue": "Arrowhead Stadium, Kansas City" },
+    { "id": 39, "group": "G", "home": "Argentina", "away": "Denmark", "date": "2026-06-20", "venue": "MetLife Stadium, New York" },
+    { "id": 40, "group": "G", "home": "Senegal", "away": "Hungary", "date": "2026-06-20", "venue": "Lincoln Financial Field, Philadelphia" },
+    { "id": 41, "group": "G", "home": "Argentina", "away": "Hungary", "date": "2026-06-25", "venue": "MetLife Stadium, New York" },
+    { "id": 42, "group": "G", "home": "Senegal", "away": "Denmark", "date": "2026-06-25", "venue": "Lincoln Financial Field, Philadelphia" },
+
+    { "id": 43, "group": "H", "home": "Spain", "away": "South Korea", "date": "2026-06-16", "venue": "AT&T Stadium, Dallas" },
+    { "id": 44, "group": "H", "home": "Serbia", "away": "Jamaica", "date": "2026-06-16", "venue": "SoFi Stadium, Los Angeles" },
+    { "id": 45, "group": "H", "home": "Spain", "away": "Serbia", "date": "2026-06-21", "venue": "AT&T Stadium, Dallas" },
+    { "id": 46, "group": "H", "home": "South Korea", "away": "Jamaica", "date": "2026-06-21", "venue": "Rose Bowl, Los Angeles" },
+    { "id": 47, "group": "H", "home": "Spain", "away": "Jamaica", "date": "2026-06-26", "venue": "AT&T Stadium, Dallas" },
+    { "id": 48, "group": "H", "home": "South Korea", "away": "Serbia", "date": "2026-06-26", "venue": "Rose Bowl, Los Angeles" },
+
+    { "id": 49, "group": "I", "home": "Morocco", "away": "Australia", "date": "2026-06-16", "venue": "MetLife Stadium, New York" },
+    { "id": 50, "group": "I", "home": "Romania", "away": "Costa Rica", "date": "2026-06-16", "venue": "BC Place, Vancouver" },
+    { "id": 51, "group": "I", "home": "Morocco", "away": "Romania", "date": "2026-06-21", "venue": "MetLife Stadium, New York" },
+    { "id": 52, "group": "I", "home": "Australia", "away": "Costa Rica", "date": "2026-06-21", "venue": "CenturyLink Field, Seattle" },
+    { "id": 53, "group": "I", "home": "Morocco", "away": "Costa Rica", "date": "2026-06-26", "venue": "MetLife Stadium, New York" },
+    { "id": 54, "group": "I", "home": "Australia", "away": "Romania", "date": "2026-06-26", "venue": "CenturyLink Field, Seattle" },
+
+    { "id": 55, "group": "J", "home": "Colombia", "away": "Bolivia", "date": "2026-06-17", "venue": "CenturyLink Field, Seattle" },
+    { "id": 56, "group": "J", "home": "Scotland", "away": "Egypt", "date": "2026-06-17", "venue": "BC Place, Vancouver" },
+    { "id": 57, "group": "J", "home": "Colombia", "away": "Scotland", "date": "2026-06-22", "venue": "CenturyLink Field, Seattle" },
+    { "id": 58, "group": "J", "home": "Egypt", "away": "Bolivia", "date": "2026-06-22", "venue": "AT&T Stadium, Dallas" },
+    { "id": 59, "group": "J", "home": "Colombia", "away": "Egypt", "date": "2026-06-27", "venue": "CenturyLink Field, Seattle" },
+    { "id": 60, "group": "J", "home": "Bolivia", "away": "Scotland", "date": "2026-06-27", "venue": "BC Place, Vancouver" },
+
+    { "id": 61, "group": "K", "home": "USA", "away": "Ecuador", "date": "2026-06-17", "venue": "SoFi Stadium, Los Angeles" },
+    { "id": 62, "group": "K", "home": "Austria", "away": "Cameroon", "date": "2026-06-17", "venue": "Scotiabank Arena, Toronto" },
+    { "id": 63, "group": "K", "home": "USA", "away": "Cameroon", "date": "2026-06-22", "venue": "SoFi Stadium, Los Angeles" },
+    { "id": 64, "group": "K", "home": "Ecuador", "away": "Austria", "date": "2026-06-22", "venue": "Hard Rock Stadium, Miami" },
+    { "id": 65, "group": "K", "home": "USA", "away": "Austria", "date": "2026-06-27", "venue": "SoFi Stadium, Los Angeles" },
+    { "id": 66, "group": "K", "home": "Ecuador", "away": "Cameroon", "date": "2026-06-27", "venue": "Hard Rock Stadium, Miami" },
+
+    { "id": 67, "group": "L", "home": "Chile", "away": "Venezuela", "date": "2026-06-18", "venue": "Estadio Akron, Guadalajara" },
+    { "id": 68, "group": "L", "home": "Slovakia", "away": "Qatar", "date": "2026-06-18", "venue": "Mercedes-Benz Stadium, Atlanta" },
+    { "id": 69, "group": "L", "home": "Chile", "away": "Qatar", "date": "2026-06-23", "venue": "Estadio Akron, Guadalajara" },
+    { "id": 70, "group": "L", "home": "Venezuela", "away": "Slovakia", "date": "2026-06-23", "venue": "Hard Rock Stadium, Miami" },
+    { "id": 71, "group": "L", "home": "Chile", "away": "Slovakia", "date": "2026-06-28", "venue": "Estadio Akron, Guadalajara" },
+    { "id": 72, "group": "L", "home": "Venezuela", "away": "Qatar", "date": "2026-06-28", "venue": "Hard Rock Stadium, Miami" }
+  ]
+}
